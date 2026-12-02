@@ -1,0 +1,6 @@
+Deployment failed with HRESULT: 0x80073CF0, Package could not be opened.
+
+error 0x800B0109: The root certificate of the signature in the app package or bundle must be trusted.
+
+NOTE: For additional information, look for [ActivityId] 4d3d9970-8257-000a-0860-834d5782dd01 in the Event Log or use the command line Get-AppPackageLog -ActivityID 4d3d9970-8257-000a-0860-834d5782dd01
+

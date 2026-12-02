@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "CYRA · Desktop Companion",
+  "version": "0.2.0",
+  "description": "Connect selected AI website tabs to CYRA, your Windows desktop companion. No API keys.",
+  "permissions": ["storage", "alarms", "tabs"],
+  "host_permissions": ["http://127.0.0.1:47831/*", "https://chatgpt.com/*", "https://claude.ai/*", "https://gemini.google.com/*"],
+  "background": {"service_worker": "background.js"},
+  "icons": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"},
+  "action": {"default_popup": "popup.html", "default_title": "CYRA", "default_icon":{"16":"icons/16.png","32":"icons/32.png"}},
+  "content_scripts": [{"matches": ["https://chatgpt.com/*", "https://claude.ai/*", "https://gemini.google.com/*"], "js": ["content.js"], "run_at": "document_idle"}]
+}

@@ -1,0 +1,20 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="CYRA" Manufacturer="Nima Shaheswarzadeh" Version="$(var.Version)"
+           Scope="perUser" UpgradeCode="D7A76591-4248-457E-A2A8-F6DBAF14F603">
+    <MajorUpgrade DowngradeErrorMessage="A newer version of CYRA is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+    <StandardDirectory Id="LocalAppDataFolder">
+      <Directory Id="INSTALLFOLDER" Name="CYRA" />
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder">
+      <Component Id="StartMenuShortcut" Guid="75A8629C-3BB6-4D26-ADDD-D899750D7D16">
+        <Shortcut Id="CyraShortcut" Name="CYRA" Target="[INSTALLFOLDER]CYRA.exe" WorkingDirectory="INSTALLFOLDER" />
+        <RegistryValue Root="HKCU" Key="Software\CYRA\Installer" Name="StartMenu" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+    </StandardDirectory>
+    <Feature Id="Cyra" Title="CYRA">
+      <Files Directory="INSTALLFOLDER" Include="$(var.Payload)\**" />
+      <ComponentRef Id="StartMenuShortcut" />
+    </Feature>
+  </Package>
+</Wix>

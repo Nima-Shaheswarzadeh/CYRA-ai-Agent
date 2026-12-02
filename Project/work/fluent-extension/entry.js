@@ -1,0 +1,13 @@
+import '@fluentui/web-components/button.js';
+import '@fluentui/web-components/text-input.js';
+import '@fluentui/web-components/dropdown.js';
+import '@fluentui/web-components/listbox.js';
+import '@fluentui/web-components/option.js';
+import '@fluentui/web-components/switch.js';
+import '@fluentui/web-components/textarea.js';
+import {setTheme} from '@fluentui/web-components';
+import {webLightTheme,webDarkTheme} from '@fluentui/tokens';
+window.cyraSetTheme=mode=>{const dark=mode==='dark'||(mode!=='light'&&matchMedia('(prefers-color-scheme:dark)').matches);setTheme(dark?webDarkTheme:webLightTheme);document.documentElement.dataset.theme=dark?'dark':'light';};
+window.cyraSetTheme('system');
+await Promise.all(['fluent-button','fluent-text-input','fluent-dropdown','fluent-switch','fluent-textarea'].map(tag=>customElements.whenDefined(tag)));
+await import('../../outputs/NavaAgent/extension/popup.js');

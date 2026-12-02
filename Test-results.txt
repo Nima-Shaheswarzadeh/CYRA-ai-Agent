@@ -1,0 +1,79 @@
+PASS parse structured reply
+PASS reject stale turn
+PASS reject unknown tool
+PASS reject final reply with actions
+PASS reject invalid key
+PASS reject null action list
+PASS reject null action
+PASS reject null action field
+PASS reject missing script before batch execution
+PASS reject missing typing text
+PASS report malformed JSON as invalid data
+PASS disabled screenshots cannot be sent
+PASS requested screenshot may use budget
+PASS image cooldown prevents repeated uploads
+PASS image cooldown expires
+PASS per-request image cap enforced
+PASS image request cannot bundle actions
+PASS image routing eligibility
+PASS quota cooldown prevents selection
+PASS stale connections excluded
+PASS PowerShell output captured
+PASS PowerShell process canceled
+PASS desktop enumeration
+PASS real desktop PNG capture
+PASS optimized screenshot is a bounded JPEG
+PASS bridge rejects missing token
+PASS bridge rejects web origins
+PASS native submit rejects non-active jobs
+PASS heartbeat registers ready provider
+PASS bridge full request response
+PASS canceled job removed
+PASS text workflow does not attach automatic screenshots
+PASS text workflow does not attach automatic screenshots
+PASS engine feeds actual action result back to model
+PASS engine completes verified two-turn workflow
+PASS outcome reports actual messages and zero images
+PASS accept current-turn verified completion
+PASS failed process cannot finish locally
+PASS stale verification cannot finish run
+PASS exit zero alone cannot finish run
+PASS verification must be final output
+PASS compact base prompt reduces characters by at least 25 percent
+BASE PROMPT CHARACTERS: 1482 -> 896
+PASS one-message real PowerShell verification in free mode
+PASS approval count matches free policy
+PASS one-message real PowerShell verification in standard mode
+PASS approval count matches standard policy
+PASS one-message real PowerShell verification in strict mode
+PASS approval count matches strict policy
+PASS PowerShell errors stop before later success output
+PASS CLIXML errors survive compression as readable text
+PASS real PowerShell error is readable to planner
+PASS follow-up context retains goal and actual failure after reload
+PASS new conversation remains empty instead of reseeding history
+PASS planner is told local actions require no website tool registration
+PASS failed action stops its batch and passes actual error for repair
+ALL 55 CHECKS PASSED
+✔ ready status requires an empty composer (8.1026ms)
+✔ quota alert disables provider (2.0675ms)
+✔ wrong selected tab is rejected (3.6294ms)
+✔ existing draft is preserved (1.5279ms)
+✔ sends once and reads a fresh complete JSON response (2.9063ms)
+✔ original accessibility response preserves valid JSON despite smart quotes (1.7143ms)
+✔ stale turn cannot be accepted (15.8165ms)
+✔ cancel stops page generation (3.3236ms)
+✔ disabled image upload does not send (2.4792ms)
+✔ missing send button fails without submission (4.0541ms)
+✔ disabled first send candidate does not hide an enabled button (2.5033ms)
+✔ ignored DOM click uses exactly one native Enter fallback (2.7389ms)
+✔ failed native send does not repeatedly click or submit (2.0291ms)
+✔ malformed completed answer returns promptly for validation instead of a long timeout (2.221ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 347.4419
