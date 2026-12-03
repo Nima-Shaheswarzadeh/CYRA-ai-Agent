@@ -15,7 +15,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nima-Shaheswarzadeh/CYRA-ai-Agent/releases"><strong>دانلود و انتشارها</strong></a> ·
+  <a href="https://github.com/Nima-Shaheswarzadeh/CYRA-ai-Agent/releases/download/v0.2.5/CYRA-0.2.5-x64.msi"><img src="https://img.shields.io/badge/Download-Windows%20MSI-0078D4?style=for-the-badge&logo=windows" alt="دانلود مستقیم سایرا برای ویندوز، MSI"></a>
+  <a href="https://github.com/Nima-Shaheswarzadeh/CYRA-ai-Agent/releases/download/v0.2.5/CYRA-Edge-Extension-0.2.5.zip"><img src="https://img.shields.io/badge/Download-Edge%20Extension-22C55E?style=for-the-badge" alt="دانلود مستقیم افزونهٔ Edge"></a>
+</p>
+
+<p align="center" dir="rtl">
+  <a href="https://github.com/Nima-Shaheswarzadeh/CYRA-ai-Agent/releases/download/v0.2.5/CYRA-0.2.5-x64.msi"><strong>⬇️ دانلود ویندوز (MSI)</strong></a> ·
+  <a href="https://github.com/Nima-Shaheswarzadeh/CYRA-ai-Agent/releases/download/v0.2.5/CYRA-Edge-Extension-0.2.5.zip"><strong>🧩 دانلود افزونهٔ Edge</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Nima-Shaheswarzadeh/CYRA-ai-Agent/releases/tag/v0.2.5">پیش‌نمایش ۰.۲.۵</a> ·
   <a href="#cyra-install">راهنمای نصب</a> ·
   <a href="https://github.com/Nima-Shaheswarzadeh/CYRA-ai-Agent/issues">گزارش مشکل</a>
 </p>
@@ -61,15 +71,14 @@
 
 **پیش‌نیازها:** ویندوز ۱۱ نسخهٔ ۶۴ بیتی، Microsoft Edge و نشست فعال در یکی از سایت‌های پشتیبانی‌شده.
 
-بسته‌های منتشرشده در [Releases](https://github.com/Nima-Shaheswarzadeh/CYRA-ai-Agent/releases) قرار می‌گیرند. نام فایل‌های زیر مربوط به ساخت **۰.۲.۵** است؛ اگر آن نسخه را در Releases نمی‌بینید، هنوز برای دانلود عمومی در دسترس نیست.
+لینک‌های زیر مستقیم فایل **پیش‌نمایش ۰.۲.۵** را دانلود می‌کنند. برای نصب معمول ویندوز، MSI را انتخاب کنید.
 
 | فایل | کاربرد |
 |---|---|
-| `CYRA-0.2.5-x64.msi` | نصب برنامهٔ ویندوز |
-| `CYRA-0.2.5-x64.msix` | نصب با Windows App Installer؛ نیازمند اعتماد ویندوز به گواهی ناشر |
-| `CYRA-0.2.5-Windows-x64.zip` | اجرای بدون نصب؛ همهٔ فایل‌ها را استخراج کنید و `CYRA.exe` را اجرا کنید |
-| `CYRA-Edge-Extension-0.2.5.zip` | بستهٔ جداگانهٔ افزونه |
-| `CYRA-Publisher.cer` | گواهی عمومی ناشر محلی |
+| [دانلود MSI](https://github.com/Nima-Shaheswarzadeh/CYRA-ai-Agent/releases/download/v0.2.5/CYRA-0.2.5-x64.msi) | نصب برنامهٔ ویندوز |
+| [دانلود MSIX](https://github.com/Nima-Shaheswarzadeh/CYRA-ai-Agent/releases/download/v0.2.5/CYRA-0.2.5-x64.msix) | نصب با Windows App Installer؛ نیازمند اعتماد ویندوز به گواهی ناشر |
+| [دانلود ZIP افزونهٔ Edge](https://github.com/Nima-Shaheswarzadeh/CYRA-ai-Agent/releases/download/v0.2.5/CYRA-Edge-Extension-0.2.5.zip) | بستهٔ جداگانهٔ افزونه |
+| [دانلود گواهی عمومی](https://github.com/Nima-Shaheswarzadeh/CYRA-ai-Agent/releases/download/v0.2.5/CYRA-Publisher.cer) | گواهی عمومی ناشر محلی |
 
 **راه‌اندازی افزونه:** ZIP افزونه را استخراج کنید. در Edge به `edge://extensions/` بروید، **Developer mode** و بعد **Load unpacked** را بزنید و پوشه‌ای را انتخاب کنید که `manifest.json` داخل آن است. کد اتصال را از سایرا در افزونه وارد کنید، تب سرویس را باز کنید و **اتصال تب فعلی** را بزنید.
 
