@@ -1,12 +1,10 @@
-# CYRA 0.2.5 for Windows x64
+# راهنمای نصب سایرا ۰.۲.۱۰ روی ویندوز ۱۱ (۶۴ بیتی)
 
-Use one desktop option from [Installers](Installers/):
+فایل‌ها را از [پیش‌نمایش رسمی ۰.۲.۱۰](https://github.com/Nima-Shaheswarzadeh/CYRA-ai-Agent/releases/tag/v0.2.10) بگیرید.
 
-- **MSI:** Installs CYRA and adds a Start menu shortcut.
-- **MSIX:** Opens in Windows App Installer. The package uses the included public local publisher certificate; Windows on the test PC does not currently trust it.
-- **Windows x64 ZIP:** Extract all files into a folder, then run CYRA.exe. No installer is needed.
+1. **MSI** روش پیشنهادی نصب است. **MSIX** گزینهٔ جایگزین است؛ فقط یکی را نصب کنید. برای MSIX، ابتدا [راهنمای فارسی گواهی ناشر](./INSTALL-MSIX-FA.md) را بخوانید.
+2. ZIP افزونهٔ Edge هم‌نسخه را استخراج کنید. در `edge://extensions/` گزینهٔ **Developer mode → Load unpacked** را بزنید و پوشه‌ای را انتخاب کنید که `manifest.json` در ریشهٔ آن است.
+3. کد اتصال سایرا را در افزونه وارد کنید. سپس در تب سرویس هوش مصنوعی، **اتصال تب فعلی** را بزنید.
+4. اگر تحویل پیام یا پیوست تأیید نشد، قبل از تلاش دوباره همان تب را بررسی کنید. سایرا ارسال نامطمئن را خودکار تکرار نمی‌کند.
 
-For the Edge extension, extract the separate CYRA-Edge-Extension ZIP. Open edge://extensions/ in Edge, then use Developer mode > Load unpacked and select the extracted folder containing manifest.json. Pair it using the code shown in CYRA.
-
-[SHA256SUMS.txt](SHA256SUMS.txt) lists checksums for all five release files.
-Source and developer tooling are kept in the CYRA-ai-Agent - Copy checkout.
+فایل `SHA256SUMS.txt` در Release برای بررسی صحت دانلودهاست و برای نصب لازم نیست.
