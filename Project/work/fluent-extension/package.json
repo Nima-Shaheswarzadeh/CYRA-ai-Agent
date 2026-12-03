@@ -1,6 +1,0 @@
-{
-  "dependencies": {
-    "@fluentui/web-components": "^3.2.1",
-    "esbuild": "^0.28.2"
-  }
-}
